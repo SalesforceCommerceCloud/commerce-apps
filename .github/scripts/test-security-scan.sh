@@ -181,6 +181,50 @@ assert_blocks "innerHTML assignment" "$cap"
 cap="$(mkcap)"; printf 'var x = el.innerHTML;\n' > "$cap/app.js"
 assert_passes "innerHTML read is safe" "$cap"
 
+cap="$(mkcap)"; printf '%s\n' \
+  'const _$litType$ = 1;' \
+  'static createElement(t,e){const s=g.createElement("template");return s.innerHTML=t,s}' \
+  > "$cap/lit.js"
+assert_passes "minified Lit template innerHTML is allowed" "$cap"
+
+cap="$(mkcap)"; cat > "$cap/lit.js" <<'EOF'
+const litHtml = "lit-html";
+function createElement(html) {
+  const el = document.createElement('template');
+  el.innerHTML = html;
+  return el;
+}
+EOF
+assert_passes "unminified Lit template innerHTML is allowed" "$cap"
+
+cap="$(mkcap)"; printf '%s\n' \
+  'const _$litType$ = 1;' \
+  'document.createElement("template").innerHTML = html;' \
+  > "$cap/lit.js"
+assert_passes "chained Lit template innerHTML is allowed" "$cap"
+
+cap="$(mkcap)"; cat > "$cap/app.js" <<'EOF'
+const _$litType$ = 1;
+function createElement(html) {
+  const el = document.createElement('template');
+  el.innerHTML = html;
+  return el;
+}
+document.getElementById('app').innerHTML = userInput;
+EOF
+assert_blocks "other innerHTML in a Lit file still blocks" "$cap"
+
+cap="$(mkcap)"; printf '%s\n' \
+  'const _$litType$=1;const s=g.createElement("template");return s.innerHTML=t;el.innerHTML=userInput;' \
+  > "$cap/app.js"
+assert_blocks "second innerHTML on the Lit line still blocks" "$cap"
+
+cap="$(mkcap)"; printf '%s\n' \
+  "const el = document.createElement('template');" \
+  'el.innerHTML = userInput;' \
+  > "$cap/app.js"
+assert_blocks "template innerHTML without Lit still blocks" "$cap"
+
 echo ""
 
 # ---------------------------------------------------------------------------
