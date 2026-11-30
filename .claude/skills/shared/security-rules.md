@@ -8,7 +8,7 @@ Must fix before packaging or submission:
 
 - S1: Dynamic code evaluation constructs — code injection sinks
 - S2: Dynamic module loading with concatenation
-- S3: Unsafe innerHTML assignment — XSS risk. Lit's assignment to a `<template>` created with `createElement("template")` is allowed when that file is the Lit runtime (`_$litType$`, `lit-html`, or `lit-noChange`). Any other assignment still blocks.
+- S3: Unsafe innerHTML assignment — XSS risk
 - S4: Hardcoded secrets (API keys, AWS keys, GitHub PATs, Slack tokens, private keys)
 - S5: Hardcoded credentials in impex XML
 - S7: Inline Authorization headers — must use service framework
