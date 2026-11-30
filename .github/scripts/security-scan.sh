@@ -346,14 +346,16 @@ S15_IDEAL_TAX="    <timeout-millis>5000</timeout-millis>\n    <rate-limit-enable
 S15_IDEAL_PAYMENT="    <timeout-millis>10000</timeout-millis>\n    <rate-limit-enabled>true</rate-limit-enabled>\n    <rate-limit-calls>50</rate-limit-calls>\n    <rate-limit-millis>1000</rate-limit-millis>\n    <cb-enabled>true</cb-enabled>\n    <cb-calls>3</cb-calls>\n    <cb-millis>10000</cb-millis>"
 S15_IDEAL_FRAUD="    <timeout-millis>5000</timeout-millis>\n    <rate-limit-enabled>true</rate-limit-enabled>\n    <rate-limit-calls>100</rate-limit-calls>\n    <rate-limit-millis>1000</rate-limit-millis>\n    <cb-enabled>true</cb-enabled>\n    <cb-calls>3</cb-calls>\n    <cb-millis>10000</cb-millis>"
 S15_IDEAL_SHIPPING="    <timeout-millis>5000</timeout-millis>\n    <rate-limit-enabled>true</rate-limit-enabled>\n    <rate-limit-calls>100</rate-limit-calls>\n    <rate-limit-millis>1000</rate-limit-millis>\n    <cb-enabled>true</cb-enabled>\n    <cb-calls>5</cb-calls>\n    <cb-millis>10000</cb-millis>"
+S15_IDEAL_OMS="    <timeout-millis>10000</timeout-millis>\n    <rate-limit-enabled>true</rate-limit-enabled>\n    <rate-limit-calls>100</rate-limit-calls>\n    <rate-limit-millis>1000</rate-limit-millis>\n    <cb-enabled>true</cb-enabled>\n    <cb-calls>5</cb-calls>\n    <cb-millis>10000</cb-millis>"
 S15_IDEAL_DEFAULT="    <timeout-millis>10000</timeout-millis>\n    <rate-limit-enabled>true</rate-limit-enabled>\n    <rate-limit-calls>100</rate-limit-calls>\n    <rate-limit-millis>1000</rate-limit-millis>\n    <cb-enabled>true</cb-enabled>\n    <cb-calls>5</cb-calls>\n    <cb-millis>10000</cb-millis>"
 
 s15_get_ideal() {
   case "$APP_DOMAIN" in
     tax) printf '%b' "$S15_IDEAL_TAX" ;;
-    payment) printf '%b' "$S15_IDEAL_PAYMENT" ;;
+    payment|giftcard) printf '%b' "$S15_IDEAL_PAYMENT" ;;
     fraud) printf '%b' "$S15_IDEAL_FRAUD" ;;
     shipping) printf '%b' "$S15_IDEAL_SHIPPING" ;;
+    oms) printf '%b' "$S15_IDEAL_OMS" ;;
     *) printf '%b' "$S15_IDEAL_DEFAULT" ;;
   esac
 }
@@ -587,11 +589,13 @@ if [[ -n "$install_services" && -f "$install_services" ]]; then
 fi
 
 # Q5: SITEID placeholder check in impex (BLOCK)
+# site-id="Sites" is the Business Manager organization site. Install replaces the
+# SITEID token with the storefront repository id and leaves "Sites" unchanged.
 for f in ${XML_FILES[@]+"${XML_FILES[@]}"}; do
   [[ -z "$f" ]] && continue
   while IFS= read -r line; do
     block "$f" "Hardcoded site-id — use SITEID placeholder: $line"
-  done < <(grep -nE 'site-id="[^"]*"' "$f" 2>/dev/null | grep -v 'SITEID' | grep -v 'mode="delete"' | head -3)
+  done < <(grep -nE 'site-id="[^"]*"' "$f" 2>/dev/null | grep -v 'SITEID' | grep -v 'site-id="Sites"' | grep -v 'mode="delete"' | head -3)
 done
 
 # Q6: Absolute paths in code (BLOCK)

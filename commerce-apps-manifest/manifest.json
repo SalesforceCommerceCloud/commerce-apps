@@ -29,9 +29,9 @@
       "type": "app",
       "provider": "thirdParty",
       "companyName": "Avalara",
-      "version": "1.0.2",
-      "zip": "avalara-tax-v1.0.2.zip",
-      "sha256": "6364276001cba49aae71b2030f67777f4ed2579c0506d58810c6364fa2a0c040",
+      "version": "1.0.3",
+      "zip": "avalara-tax-v1.0.3.zip",
+      "sha256": "7cf4753fb956a8bc147fe6e06e36cf2bd22d9bdcc9e6945c10a7ae84efc3e17f",
       "badge": "popular",
       "isFeatured": true,
       "featuredTagline": "Avalara automatically calculates accurate, real-time sales tax at checkout — keeping you compliant in every jurisdiction you sell in.",
@@ -75,14 +75,16 @@
     {
       "id": "zenkraft-shipping",
       "name": "Zenkraft Shipping",
-      "description": "Shipping rate calculation and estimated delivery dates powered by Zenkraft.",
+      "description": "Shipping rate calculation, estimated delivery dates, order tracking, and returns powered by Zenkraft.",
       "iconName": "zenkraft.png",
       "domain": "shipping",
       "type": "app",
       "provider": "thirdParty",
-      "version": "1.0.0",
-      "zip": "zenkraft-shipping-v1.0.0.zip",
-      "sha256": "fbdf241dfca9c412c634c107a8d5d02a5f0e55fd9b26d36f92c5b340a250bf55"
+      "companyName": "Zenkraft",
+      "version": "1.1.1",
+      "zip": "zenkraft-shipping-v1.1.1.zip",
+      "sha256": "e63d4a8d94b20e966329850c32c546a4a16600a2ba106f48902b609f3f66cfd7",
+      "featuredLearnMoreUrl": "https://learn.zenkraft.com/salesforce-native-shipping-for-agentic-commerce-storefronts?utm_source=salesforce&utm_medium=referral&utm_campaign=storefront-next"
     }
   ],
   "payment": [
@@ -145,6 +147,17 @@
       "provider": "custom"
     }
   ],
+  "oms": [
+    {
+      "id": "custom-oms",
+      "name": "Custom OMS",
+      "description": "Configure a custom order management integration by providing your own APIs.",
+      "iconName": "custom.svg",
+      "domain": "oms",
+      "type": "custom",
+      "provider": "custom"
+    }
+  ],
   "analytics": [
     {
       "id": "custom-analytics",
@@ -191,6 +204,17 @@
       }
     }
   ],
+  "product-catalog": [
+    {
+      "id": "custom-product-catalog",
+      "name": "Custom Product Catalog",
+      "description": "Configure a custom product catalog integration by providing your own APIs.",
+      "iconName": "custom.svg",
+      "domain": "product-catalog",
+      "type": "custom",
+      "provider": "custom"
+    }
+  ],
   "ratings-and-reviews": [
     {
       "id": "custom-ratings-and-reviews",
@@ -231,6 +255,17 @@
       "description": "Configure a custom content management integration by providing your own APIs.",
       "iconName": "custom.svg",
       "domain": "content-management",
+      "type": "custom",
+      "provider": "custom"
+    }
+  ],
+  "scheduling": [
+    {
+      "id": "custom-scheduling",
+      "name": "Custom Scheduling",
+      "description": "Configure a custom scheduling integration by providing your own APIs.",
+      "iconName": "custom.svg",
+      "domain": "scheduling",
       "type": "custom",
       "provider": "custom"
     }
