@@ -152,11 +152,73 @@ for f in ${ALL_CODE_FILES[@]+"${ALL_CODE_FILES[@]}"}; do
 done
 
 # S3: innerHTML assignment (BLOCK)
+# Lit parses a template by assigning innerHTML on a detached <template>:
+#   const el = obj.createElement("template"); el.innerHTML = html
+#   createElement("template").innerHTML = html
+# Exempt only that assignment, and only when the file is the Lit runtime
+# (_$litType$, lit-html, or lit-noChange). Every other assignment still blocks.
+lit_template_innerhtml_hits() {
+  awk '
+    function line_is_comment(s) {
+      return s ~ /^[[:space:]]*\/\// || s ~ /^[[:space:]]*\*/ || s ~ /^[[:space:]]*\/\*/
+    }
+    function is_lit_template_assignment(text, ih_pos, start, pre, chunk, name, recv, kw) {
+      start = ih_pos - 800
+      if (start < 1) start = 1
+      pre = substr(text, start, ih_pos - start)
+      if (match(pre, /createElement[[:space:]]*\([[:space:]]*["\047]template["\047][[:space:]]*\)[[:space:]]*$/)) {
+        return 1
+      }
+      name = ""
+      chunk = pre
+      while (match(chunk, /(const|let|var)[[:space:]]+[A-Za-z_$][A-Za-z0-9_$]*[[:space:]]*=[[:space:]]*([A-Za-z_$][A-Za-z0-9_$]*\.)?createElement[[:space:]]*\([[:space:]]*["\047]template["\047][[:space:]]*\)/)) {
+        kw = substr(chunk, RSTART, RLENGTH)
+        if (match(kw, /(const|let|var)[[:space:]]+[A-Za-z_$][A-Za-z0-9_$]*/)) {
+          name = substr(kw, RSTART, RLENGTH)
+          sub(/^(const|let|var)[[:space:]]+/, "", name)
+        }
+        chunk = substr(chunk, RSTART + RLENGTH)
+      }
+      if (name == "") return 0
+      if (chunk ~ /\.innerHTML/) return 0
+      if (match(chunk, /[A-Za-z_$][A-Za-z0-9_$]*[[:space:]]*$/)) {
+        recv = substr(chunk, RSTART, RLENGTH)
+        gsub(/[[:space:]]/, "", recv)
+        if (recv == name) return 1
+      }
+      return 0
+    }
+    {
+      lines[NR] = $0
+      text = (NR == 1) ? $0 : text "\n" $0
+      if ($0 ~ /_\$litType\$/ || $0 ~ /lit-html/ || $0 ~ /lit-noChange/) lit = 1
+    }
+    END {
+      rest = text
+      base = 0
+      reported = 0
+      while (reported < 5 && match(rest, /\.innerHTML[[:space:]]*=/)) {
+        pos = base + RSTART
+        advance = RSTART + RLENGTH
+        base += advance - 1
+        rest = substr(rest, advance)
+        prefix = substr(text, 1, pos)
+        ln = gsub(/\n/, "\n", prefix) + 1
+        if (line_is_comment(lines[ln])) continue
+        if (lit && is_lit_template_assignment(text, pos)) continue
+        if (seen[ln]++) continue
+        print ln ":" lines[ln]
+        reported++
+      }
+    }
+  ' "$1"
+}
+
 for f in ${ALL_CODE_FILES[@]+"${ALL_CODE_FILES[@]}"}; do
   [[ -z "$f" ]] && continue
   while IFS= read -r line; do
     block "$f" "innerHTML assignment detected — XSS risk: $line"
-  done < <(grep -nE '\.innerHTML\s*=' "$f" 2>/dev/null | strip_comments | head -5)
+  done < <(lit_template_innerhtml_hits "$f")
 done
 
 # S4: Hardcoded secret patterns (BLOCK)
