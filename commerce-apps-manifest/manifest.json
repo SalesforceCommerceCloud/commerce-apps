@@ -23,7 +23,7 @@
     {
       "id": "avalara-tax",
       "name": "Avalara Tax",
-      "description": "Automated tax compliance solution by Avalara.",
+      "description": "Automate tax compliance directly within Storefront Next, powered by Avalara.",
       "iconName": "avalara.png",
       "domain": "tax",
       "type": "app",
@@ -123,6 +123,24 @@
       "connectionDetailsComponents": [
         "ccbm_payments/merchantAccountDetails"
       ]
+    },
+    {
+      "id": "esw-sfnext",
+      "name": "ESW",
+      "description": "ESW cross-border pricing, checkout, and fulfillment integration for Storefront Next.",
+      "iconName": "eshopworld.png",
+      "domain": "payment",
+      "type": "app",
+      "provider": "thirdParty",
+      "companyName": "ESW",
+      "version": "5.1.2",
+      "zip": "esw-sfnext-v5.1.2.zip",
+      "sha256": "5769482c60c938e716e660ecc9667dc712f9d9984802e145b5f9a8aeaa7b8f28",
+      "storefrontSupport": {
+        "sfnext": {
+          "minVersion": "1.0.1"
+        }
+      }
     }
   ],
   "fraud": [
@@ -171,7 +189,7 @@
     {
       "id": "noibu",
       "name": "Noibu",
-      "description": "Loads the Noibu session monitoring script on every storefront page.",
+      "description": "Loads Noibu session monitoring script on every storefront page",
       "iconName": "noibu.png",
       "domain": "analytics",
       "type": "app",

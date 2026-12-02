@@ -83,5 +83,9 @@
   "contentful": {
     "name": "تكامل Contentful",
     "description": "اختر إدخالات Contentful أو أصول الصور والفيديو المنشورة في Page Designer واعرضها على الخادم باستخدام مكونات SFNext React."
+  },
+  "esw-sfnext": {
+    "name": "ESW",
+    "description": "تكامل ESW للتسعير عبر الحدود وإتمام الشراء وتنفيذ الطلبات في Storefront Next."
   }
 }

@@ -83,5 +83,9 @@
   "contentful": {
     "name": "Contentful 整合",
     "description": "在 Page Designer 中選取 Contentful 項目或已發佈的圖片和影片資產，並使用 SFNext React 元件在伺服器端進行轉譯。"
+  },
+  "esw-sfnext": {
+    "name": "ESW",
+    "description": "適用於 Storefront Next 的 ESW 整合，支援跨境定價、結帳與訂單履行。"
   }
 }
