@@ -1,7 +1,12 @@
 {
   "latest": {
-    "version": "INIT",
-    "tag": "INIT"
+    "version": "5.1.2",
+    "tag": "esw-sfnext-v5.1.2"
   },
-  "versions": []
+  "versions": [
+    {
+      "version": "5.1.2",
+      "tag": "esw-sfnext-v5.1.2"
+    }
+  ]
 }
