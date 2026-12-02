@@ -83,5 +83,9 @@
   "contentful": {
     "name": "Contentful 集成",
     "description": "在 Page Designer 中选择 Contentful 条目或已发布的图片和视频资源，并使用 SFNext React 组件在服务器端进行渲染。"
+  },
+  "esw-sfnext": {
+    "name": "ESW",
+    "description": "适用于 Storefront Next 的 ESW 集成，支持跨境定价、结账和订单履行。"
   }
 }

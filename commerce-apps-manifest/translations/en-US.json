@@ -83,5 +83,9 @@
   "contentful": {
     "name": "Contentful Integration",
     "description": "Select Contentful entries or published image and video assets in Page Designer and render them server-side with SFNext React components."
+  },
+  "esw-sfnext": {
+    "name": "ESW",
+    "description": "ESW cross-border pricing, checkout, and fulfillment integration for Storefront Next."
   }
 }

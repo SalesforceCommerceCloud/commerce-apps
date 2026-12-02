@@ -83,5 +83,9 @@
   "contentful": {
     "name": "Contentful 連携",
     "description": "Page Designer で Contentful のエントリや公開済みの画像・動画アセットを選択し、SFNext React コンポーネントでサーバー側レンダリングを行います。"
+  },
+  "esw-sfnext": {
+    "name": "ESW",
+    "description": "Storefront Next 向けに、越境価格設定、チェックアウト、注文処理を提供する ESW の統合です。"
   }
 }
