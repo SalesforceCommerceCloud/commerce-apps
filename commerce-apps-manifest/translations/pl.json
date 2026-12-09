@@ -40,6 +40,10 @@
     "name": "Approaching Discounts",
     "description": "Pokaż kupującym, jak blisko ich koszyk jest odblokowania promocji na zamówienie i wysyłkę."
   },
+  "globallink": {
+    "name": "GlobalLink Connect",
+    "description": "GlobalLink firmy TransPerfect usprawnia procesy tłumaczeniowe w Agentforce Commerce, łącząc sztuczną inteligencję z wiedzą i doświadczeniem specjalistów. Rozwiązanie umożliwia lokalizację treści sklepów internetowych, upraszcza przepływy pracy i pomaga markom docierać do klientów na całym świecie. Aby skonfigurować rozwiązanie, prosimy o kontakt e-mailowy pod adresem partnerlink@transperfect.com."
+  },
   "cds-shipping": {
     "name": "Commerce Delivery Service",
     "description": "Pokaż kupującym szacowane daty dostawy produktów oraz podczas realizacji zamówienia."
