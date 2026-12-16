@@ -324,6 +324,7 @@ Every app's `domain` field must be one of these. Domains use hyphen-case. Provid
 | `merchandising` | Additional Setup | Merchandising and promotion experiences | Salesforce Approaching Discounts |
 | `product-catalog` | Additional Setup | Product catalog management | Custom product catalog integrations |
 | `scheduling` | Additional Setup | Scheduling and appointments | Custom scheduling integrations |
+| `consent-management` | Additional Setup | Customer consent and privacy preferences | Custom consent management integrations |
 
 ## Tech Stack
 

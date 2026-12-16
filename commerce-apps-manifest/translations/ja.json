@@ -87,5 +87,9 @@
   "esw-sfnext": {
     "name": "ESW",
     "description": "Storefront Next 向けに、越境価格設定、チェックアウト、注文処理を提供する ESW の統合です。"
+  },
+  "custom-consent-management": {
+    "name": "カスタム同意管理",
+    "description": "独自のAPIを使用してカスタム同意管理の統合を設定します。"
   }
 }

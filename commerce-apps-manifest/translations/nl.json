@@ -87,5 +87,9 @@
   "esw-sfnext": {
     "name": "ESW",
     "description": "ESW-integratie voor grensoverschrijdende prijzen, afrekenen en orderafhandeling in Storefront Next."
+  },
+  "custom-consent-management": {
+    "name": "Aangepast toestemmingsbeheer",
+    "description": "Configureer een aangepaste toestemmingsbeheerintegratie met uw eigen API's."
   }
 }
