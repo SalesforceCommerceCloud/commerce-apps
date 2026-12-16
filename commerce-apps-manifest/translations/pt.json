@@ -87,5 +87,9 @@
   "esw-sfnext": {
     "name": "ESW",
     "description": "Integração da ESW para preços transfronteiriços, finalização da compra e processamento de pedidos no Storefront Next."
+  },
+  "custom-consent-management": {
+    "name": "Gerenciamento de consentimento personalizado",
+    "description": "Configure uma integração de gerenciamento de consentimento personalizada fornecendo suas próprias APIs."
   }
 }

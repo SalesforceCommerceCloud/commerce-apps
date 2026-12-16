@@ -87,5 +87,9 @@
   "esw-sfnext": {
     "name": "ESW",
     "description": "Storefront Next에서 국가 간 가격 책정, 결제 및 주문 처리를 지원하는 ESW 통합입니다."
+  },
+  "custom-consent-management": {
+    "name": "맞춤 동의 관리",
+    "description": "자체 API를 제공하여 맞춤 동의 관리 통합을 구성합니다."
   }
 }

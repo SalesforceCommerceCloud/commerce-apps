@@ -305,5 +305,16 @@
       "type": "custom",
       "provider": "custom"
     }
+  ],
+  "consent-management": [
+    {
+      "id": "custom-consent-management",
+      "name": "Custom Consent Management",
+      "description": "Configure a custom consent management integration by providing your own APIs.",
+      "iconName": "custom.svg",
+      "domain": "consent-management",
+      "type": "custom",
+      "provider": "custom"
+    }
   ]
 }

@@ -87,5 +87,9 @@
   "esw-sfnext": {
     "name": "ESW",
     "description": "適用於 Storefront Next 的 ESW 整合，支援跨境定價、結帳與訂單履行。"
+  },
+  "custom-consent-management": {
+    "name": "自訂同意管理",
+    "description": "透過提供您自己的 API 來設定自訂同意管理整合。"
   }
 }
