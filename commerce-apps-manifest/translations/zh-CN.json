@@ -91,5 +91,9 @@
   "custom-consent-management": {
     "name": "自定义同意管理",
     "description": "通过提供您自己的 API 来配置自定义同意管理集成。"
+  },
+  "custom-media": {
+    "name": "自定义媒体",
+    "description": "通过提供您自己的 API 来配置自定义媒体集成。"
   }
 }

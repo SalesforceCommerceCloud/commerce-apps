@@ -91,5 +91,9 @@
   "custom-consent-management": {
     "name": "Custom Consent Management",
     "description": "Configure a custom consent management integration by providing your own APIs."
+  },
+  "custom-media": {
+    "name": "Custom Media",
+    "description": "Configure a custom media integration by providing your own APIs."
   }
 }
