@@ -40,6 +40,10 @@
     "name": "Approaching Discounts",
     "description": "أظهر للمتسوقين مدى قرب سلة التسوق الخاصة بهم من فتح العروض الترويجية للطلب والشحن."
   },
+  "globallink": {
+    "name": "GlobalLink Connect",
+    "description": "تُسهّل منصة GlobalLink من TransPerfect عمليات الترجمة في Agentforce Commerce من خلال الجمع بين الذكاء الاصطناعي والخبرة البشرية لتوطين محتوى المتاجر الإلكترونية، وتبسيط سير العمل، ومساعدة العلامات التجارية على الوصول إلى العملاء في جميع أنحاء العالم. لإعداد الخدمة، يُرجى التواصل عبر البريد الإلكتروني partnerlink@transperfect.com."
+  },
   "cds-shipping": {
     "name": "Commerce Delivery Service",
     "description": "أظهر للمتسوقين تواريخ التسليم المقدرة للمنتجات وأثناء إتمام الشراء."

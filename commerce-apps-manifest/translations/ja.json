@@ -40,6 +40,10 @@
     "name": "Approaching Discounts",
     "description": "注文および配送のプロモーションのロック解除まで、バスケットがどれだけ近づいているかを買い物客に表示します。"
   },
+  "globallink": {
+    "name": "GlobalLink Connect",
+    "description": "TransPerfectのGlobalLinkは、AIと人間の専門知識を組み合わせることで、Agentforce Commerce向けの翻訳プロセスを効率化します。オンラインストアのコンテンツのローカライズやワークフローの簡素化を実現し、ブランドが世界中の顧客にリーチできるよう支援します。導入・設定については、partnerlink@transperfect.com までメールでお問い合わせください。"
+  },
   "cds-shipping": {
     "name": "Commerce Delivery Service",
     "description": "商品およびチェックアウト時の推定配送日を買い物客に表示します。"
