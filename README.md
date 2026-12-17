@@ -325,6 +325,7 @@ Every app's `domain` field must be one of these. Domains use hyphen-case. Provid
 | `product-catalog` | Additional Setup | Product catalog management | Custom product catalog integrations |
 | `scheduling` | Additional Setup | Scheduling and appointments | Custom scheduling integrations |
 | `consent-management` | Additional Setup | Customer consent and privacy preferences | Custom consent management integrations |
+| `media` | Additional Setup | Media assets and delivery | Custom media integrations |
 
 ## Tech Stack
 

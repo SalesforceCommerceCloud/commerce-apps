@@ -91,5 +91,9 @@
   "custom-consent-management": {
     "name": "Niestandardowe zarządzanie zgodami",
     "description": "Skonfiguruj niestandardową integrację zarządzania zgodami, podając własne interfejsy API."
+  },
+  "custom-media": {
+    "name": "Multimedia niestandardowe",
+    "description": "Skonfiguruj niestandardową integrację multimediów, podając własne interfejsy API."
   }
 }

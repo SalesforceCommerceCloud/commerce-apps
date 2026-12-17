@@ -91,5 +91,9 @@
   "custom-consent-management": {
     "name": "맞춤 동의 관리",
     "description": "자체 API를 제공하여 맞춤 동의 관리 통합을 구성합니다."
+  },
+  "custom-media": {
+    "name": "맞춤 미디어",
+    "description": "자체 API를 제공하여 맞춤 미디어 통합을 구성합니다."
   }
 }

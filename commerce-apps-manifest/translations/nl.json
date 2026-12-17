@@ -91,5 +91,9 @@
   "custom-consent-management": {
     "name": "Aangepast toestemmingsbeheer",
     "description": "Configureer een aangepaste toestemmingsbeheerintegratie met uw eigen API's."
+  },
+  "custom-media": {
+    "name": "Aangepaste media",
+    "description": "Configureer een aangepaste media-integratie met uw eigen API's."
   }
 }

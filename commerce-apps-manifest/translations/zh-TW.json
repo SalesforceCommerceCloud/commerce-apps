@@ -91,5 +91,9 @@
   "custom-consent-management": {
     "name": "自訂同意管理",
     "description": "透過提供您自己的 API 來設定自訂同意管理整合。"
+  },
+  "custom-media": {
+    "name": "自訂媒體",
+    "description": "透過提供您自己的 API 來設定自訂媒體整合。"
   }
 }

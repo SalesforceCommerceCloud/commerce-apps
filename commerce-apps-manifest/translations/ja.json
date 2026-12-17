@@ -91,5 +91,9 @@
   "custom-consent-management": {
     "name": "カスタム同意管理",
     "description": "独自のAPIを使用してカスタム同意管理の統合を設定します。"
+  },
+  "custom-media": {
+    "name": "カスタムメディア",
+    "description": "独自のAPIを使用してカスタムメディア統合を設定します。"
   }
 }

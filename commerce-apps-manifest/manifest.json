@@ -316,5 +316,16 @@
       "type": "custom",
       "provider": "custom"
     }
+  ],
+  "media": [
+    {
+      "id": "custom-media",
+      "name": "Custom Media",
+      "description": "Configure a custom media integration by providing your own APIs.",
+      "iconName": "custom.svg",
+      "domain": "media",
+      "type": "custom",
+      "provider": "custom"
+    }
   ]
 }
