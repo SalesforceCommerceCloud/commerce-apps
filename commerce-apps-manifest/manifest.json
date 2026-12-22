@@ -220,6 +220,19 @@
           "minVersion": "1.2.0"
         }
       }
+    },
+    {
+      "id": "globallink",
+      "name": "GlobalLink Connect",
+      "description": "TransPerfect GlobalLink Commerce App for translating and localizing Salesforce Commerce Cloud merchandising content.",
+      "iconName": "globallink.png",
+      "companyName": "TransPerfect",
+      "domain": "merchandising",
+      "type": "app",
+      "provider": "thirdParty",
+      "version": "1.0.0",
+      "zip": "globallink-v1.0.0.zip",
+      "sha256": "20b0a6c92d82777f0d7817b8d65c17339e56b14f0d2238987bc0d22f711b603a"
     }
   ],
   "product-catalog": [
