@@ -123,24 +123,6 @@
       "connectionDetailsComponents": [
         "ccbm_payments/merchantAccountDetails"
       ]
-    },
-    {
-      "id": "esw-sfnext",
-      "name": "ESW",
-      "description": "ESW cross-border pricing, checkout, and fulfillment integration for Storefront Next.",
-      "iconName": "eshopworld.png",
-      "domain": "payment",
-      "type": "app",
-      "provider": "thirdParty",
-      "companyName": "ESW",
-      "version": "5.1.2",
-      "zip": "esw-sfnext-v5.1.2.zip",
-      "sha256": "5769482c60c938e716e660ecc9667dc712f9d9984802e145b5f9a8aeaa7b8f28",
-      "storefrontSupport": {
-        "sfnext": {
-          "minVersion": "1.0.1"
-        }
-      }
     }
   ],
   "fraud": [
@@ -218,6 +200,25 @@
       "storefrontSupport": {
         "sfnext": {
           "minVersion": "1.2.0"
+        }
+      }
+    },
+    {
+      "id": "esw-sfnext",
+      "name": "ESW",
+      "description": "ESW cross-border pricing, checkout, and fulfillment integration for Storefront Next.",
+      "iconName": "eshopworld.png",
+      "domain": "merchandising",
+      "type": "app",
+      "provider": "thirdParty",
+      "companyName": "ESW",
+      "version": "6.0.0",
+      "zip": "esw-sfnext-v6.0.0.zip",
+      "sha256": "813fe1e6b39d6e4e91be062c7d4e0fc3aa1a6e4d5f5e533ae61476c89ed99cb2",
+      "featuredLearnMoreUrl": "https://developer.esw.com/salesforce-commerce-cloud",
+      "storefrontSupport": {
+        "sfnext": {
+          "minVersion": "1.0.1"
         }
       }
     }
